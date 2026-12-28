@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> My Daily Tasks </title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>My Daily Tasks</h1>
+    <form class="task-form">
+      <input type="text" placeholder="Enter task title" required>
+      <input type="date" required>
+      <select>
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <div class="task-filters">
+      <button class="active">All</button>
+      <button>Active</button>
+      <button>Completed</button>
+    </div>
+
+    <ul class="task-list">
+      <li class="completed">
+        <input type="checkbox" checked>
+        <span>Complete project report</span>
+        <span class="priority high">High</span>
+        <span>2026-12-29</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+      <li class="completed">
+        <input type="checkbox" checked>
+        <span>Learn Javascript</span>
+        <span class="priority medium">Medium</span>
+        <span>2026-12-28</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+      <li>
+        <input type="checkbox">
+        <span>watch videos on LMS</span>
+        <span class="priority low">Low</span>
+        <span>2026-12-30</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+            <li>
+        <input type="checkbox">
+        <span>Revise HTML notes</span>
+        <span class="priority high">High</span>
+        <span>2026-12-29</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+      <li class="completed">
+        <input type="checkbox" checked>
+        <span>Drink 8 glasses of water</span>
+        <span class="priority low">Low</span>
+        <span>2026-12-28</span>
+        <button>Edit</button>
+        <button>Delete</button>
+      </li>
+    </ul>
+  </div>
+</body>
+</html>
+
