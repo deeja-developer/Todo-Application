@@ -10,7 +10,9 @@ body {
 }
 
 .container {
+  width: 100%;
   max-width: 820px;
+  min-height: calc(100vh - 90px);
   margin: auto;
   background: #FFFCF7;
   padding: 40px 38px;
@@ -186,4 +188,29 @@ h1 {
     input, select, button {
         width: 100%;
     }
+  }
+  /* Laptop ke liye */
+.container {
+  width: 100%;
+  max-width: 1300px;
+  min-height: calc(100vh - 90px);
+}
+
+/* Mobile ke liye */
+@media (max-width: 768px) {
+  body {
+    padding: 15px 10px;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 100%;
+    min-height: calc(100vh - 30px);
+    padding: 25px 18px;
+    border-radius: 6px 25px 6px 25px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
 }
